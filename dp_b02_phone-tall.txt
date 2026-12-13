@@ -1,0 +1,4 @@
+phone-tall   mouse: 3859 checks, 0 failures, 379s
+phone-tall   touch: 685 checks, 0 failures, 66s
+
+TOTAL: 4544 checks, 0 failures

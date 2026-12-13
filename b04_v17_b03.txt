@@ -1,0 +1,25 @@
+PASS after(): fires once; same key replaces the older item (cancel token) -> y,a
+FAIL loop stops when nothing is active
+PASS paused clock: timer frozen and ZERO rAF calls
+PASS resume: frozen timer completes (remaining time kept)
+PASS timeline: steps in time order, each once, then done
+PASS seq: relative delays
+PASS flush(group): every pending step/callback runs exactly once NOW, nothing leaks
+PASS cancelGroup drops silently
+PASS priority cap: at most 64 live items (got 64)
+PASS overflow finishes the lowest-priority items early instead of leaking (137 completed)
+PASS important (pri 1) item was not shed
+PASS time scale .5 doubles duration (191 ms for 100 ms)
+PASS tab hidden: pending cleanup completes immediately
+PASS overlapping shakes: the 2nd shake is not cut short by the 1st one's timer (V16 bug)
+PASS precondition: effects alive
+PASS restart mid-effects: particles and banners/popups are gone at once (V16 leaves them over the new game)
+PASS banner is frozen while paused (not removed by a wall-clock timer)
+PASS banner finishes after resume
+PASS pause -> Home: clock is running again (toasts etc. can expire)
+PASS time scale 0 freezes particles (Fx shares the clock)
+PASS after: effects finished, no drivers/timers left
+PASS single loop stopped when idle
+PASS no console/page errors []
+
+V17 B03: 22 passed, 1 failed of 23

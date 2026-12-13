@@ -1,0 +1,190 @@
+{
+ "environment": "412x915 @2x touch, headless Chromium (software GL, shared CPU) - NOT a phone",
+ "method": "tests/baseline_v17.py, identical scenario, 3 runs per build, same machine",
+ "V16_runs": [
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 77.0,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 0,
+   "paused_2s_rAF_calls": 121,
+   "hidden_audio_state": "running",
+   "hidden_timers": 1,
+   "restart20_delta": {
+    "dom": 14,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 4.4,
+   "drag_latency_p95_ms": 8.1,
+   "load_dcl_ms": 589
+  },
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 77.2,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 1,
+   "paused_2s_rAF_calls": 121,
+   "hidden_audio_state": "running",
+   "hidden_timers": 1,
+   "restart20_delta": {
+    "dom": 8,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 4.4,
+   "drag_latency_p95_ms": 24,
+   "load_dcl_ms": 1063
+  },
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 76.8,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 1,
+   "paused_2s_rAF_calls": 121,
+   "hidden_audio_state": "running",
+   "hidden_timers": 1,
+   "restart20_delta": {
+    "dom": 11,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 7.3,
+   "drag_latency_p95_ms": 12.2,
+   "load_dcl_ms": 420
+  }
+ ],
+ "V17_B01_runs": [
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 77.3,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 0,
+   "paused_2s_rAF_calls": 0,
+   "hidden_audio_state": "suspended",
+   "hidden_timers": 0,
+   "restart20_delta": {
+    "dom": 11,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 5.2,
+   "drag_latency_p95_ms": 32.6,
+   "load_dcl_ms": 488
+  },
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 77.3,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 0,
+   "paused_2s_rAF_calls": 0,
+   "hidden_audio_state": "suspended",
+   "hidden_timers": 0,
+   "restart20_delta": {
+    "dom": 11,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 6.4,
+   "drag_latency_p95_ms": 11,
+   "load_dcl_ms": 512
+  },
+  {
+   "idle_rAF_2s": 0,
+   "idle_intervals": 1,
+   "clear_high_fps": 79.2,
+   "clear_high_p99_ms": 16.8,
+   "clear_high_over33ms": 0,
+   "paused_2s_rAF_calls": 0,
+   "hidden_audio_state": "suspended",
+   "hidden_timers": 0,
+   "restart20_delta": {
+    "dom": 7,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   },
+   "drag_latency_median_ms": 5.4,
+   "drag_latency_p95_ms": 7.4,
+   "load_dcl_ms": 396
+  }
+ ],
+ "verdict": {
+  "proven_improvements": [
+   "paused rAF calls with active effects: 121 -> 0 (all 3 runs each)",
+   "background: AudioContext running + music timer -> suspended + 0 timers (all 3 runs each)",
+   "drag started during a screen shake: V16 commits the wrong cell (up to 3 px board offset), V17 commits the cell under the finger",
+   "B03: restart during effects clears particles/banners at once; shakes no longer cut each other short; banners freeze while paused; one rAF loop for DOM timing + particles"
+  ],
+  "no_difference_detected": [
+   "clear-effect frame time (avg ~77 fps = 60Hz headless cap, p99 16.8ms)",
+   "drag input latency (p95 varies 7-33 ms run-to-run on BOTH builds: noise)",
+   "DOM/timers/listeners after 20 restarts (no accumulation in either build)",
+   "drag latency in ms (noisy; not claimed)"
+  ],
+  "not_measurable_here": [
+   "memory (performance.memory is quantized to 10 MB in headless Chromium)",
+   "GPU, thermal, battery, real Android devices"
+  ]
+ },
+ "B02_input_monitor_sample": {
+  "note": "one scripted drag, ?perf=1, headless Chromium; counts are deterministic, timings are not phone numbers",
+  "pointermoves": 34,
+  "framesComputed": 21,
+  "duplicateFramesSkipped": 15,
+  "previewUpdates": 7,
+  "transformWrites": 11,
+  "transformWritesSkipped": 10,
+  "placement_compute_ms": {
+   "avg": 0.0143,
+   "p95": 0.1
+  },
+  "preview_update_ms": {
+   "avg": 0.0571,
+   "p95": 0.2
+  },
+  "event_to_frame_latency_ms": {
+   "p50": 6.8,
+   "p95": 10.2
+  }
+ },
+ "B03_run": {
+  "paused_2s_rAF_calls": 0,
+  "hidden_audio_state": "suspended",
+  "clear_high_fps": 60.0,
+  "clear_high_p99_ms": 16.8,
+  "clear_high_over33ms": 0,
+  "restart20_delta": {
+   "dom": 15,
+   "tm": 0,
+   "iv": 0,
+   "ls": 0,
+   "ghosts": 0,
+   "heap": 0
+  },
+  "drag_latency_p95_ms": 10.2,
+  "note": "clear_high_fps 77 -> 60 is a measurement artifact (two interleaved rAF loops became one), not a speed-up"
+ }
+}

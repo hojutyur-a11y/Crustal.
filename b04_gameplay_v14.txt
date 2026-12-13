@@ -1,0 +1,50 @@
+PASS board has 8x8=64 cells
+PASS 3 pieces in hand
+PASS undo/hint pills visible, counts 3 and 5
+PASS pills inside viewport, disjoint
+PASS pills do not overlap pause/abilities/board cells
+PASS touch target: ~40px tall hit area, wide enough, hits resolve to the button
+PASS mouse drag places piece (1 cube)
+PASS undo restores board, hand, score
+PASS undo count persisted in session
+PASS invalid placement (occupied) rejected
+PASS touch drag places piece (3 cubes)
+PASS touchcancel mid-drag: nothing placed, ghost removed
+PASS drag works again after cancel
+PASS rapid drags (0ms gap): all 3 placed, none lost, none duplicated
+PASS 2 undos consumed (1 free + 1 paid), board empty, undo counter 1 left
+PASS 3rd undo refused (only 25 energy left, needs 75), piece stays, toast shown
+PASS hint highlights suggested piece (the dot) and its 1 target cell
+PASS hint explains the clear
+PASS hint never plays: board/score/hand unchanged, hint count 4 left
+PASS hint cleared on use; line cleared by following hint
+PASS combo banner: PERFECT
+PASS combo banner: DOUBLE COMBO
+PASS combo banner: TRIPLE COMBO
+PASS combo banner: MEGA COMBO
+PASS combo banner: ULTRA COMBO
+PASS 3 lines in one move: CRYSTAL CHAIN banner
+PASS Energy Abilities sheet opens with 4 abilities
+PASS hint inert while sheet open
+PASS pause opens
+PASS no play while paused
+PASS undo/hint inert while paused
+PASS resume closes pause
+PASS restart resets board and score, undo/hint counters
+PASS language button responds (menu or language change)
+PASS Arabic: new buttons translated + RTL
+PASS old save (no undos/hints fields) loads: score kept, counts 3/5
+PASS 320x568: mouse drag lands exactly on the previewed cell (4,4)
+PASS 360x640: mouse drag lands exactly on the previewed cell (4,4)
+PASS 360x800: mouse drag lands exactly on the previewed cell (4,4)
+PASS 390x844: mouse drag lands exactly on the previewed cell (4,4)
+PASS 412x915: mouse drag lands exactly on the previewed cell (4,4)
+PASS 320x568: undo/hint hit areas overlap no board/ability/pause/settings control
+PASS 360x640: undo/hint hit areas overlap no board/ability/pause/settings control
+PASS 360x740: undo/hint hit areas overlap no board/ability/pause/settings control
+PASS 390x844: undo/hint hit areas overlap no board/ability/pause/settings control
+PASS 412x915: undo/hint hit areas overlap no board/ability/pause/settings control
+PASS 320x568: pills inside viewport, no horizontal overflow
+PASS no console/page errors
+
+UI v14: 48 passed, 0 failed, 0 skipped of 48

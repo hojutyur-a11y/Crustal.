@@ -1,0 +1,4 @@
+phone-small  mouse: 686 checks, 0 failures, 67s
+phone-small  touch: 684 checks, 0 failures, 65s
+
+TOTAL: 1370 checks, 0 failures

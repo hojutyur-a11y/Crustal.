@@ -1,0 +1,112 @@
+
+> crystal-quest@0.1.0 test
+> node tests/engine.test.mjs && node tests/session.test.mjs && node tests/abilities.test.mjs && node tests/combo.test.mjs
+
+PASS dropCell maps finger to anchor cell
+PASS invalid drop rejected, state unchanged
+PASS save/restore roundtrip (pause/resume)
+PASS corrupt save rejected
+PASS restart resets state
+PASS ability not reusable
+PASS locale keys match en (EN/AR/FR)
+PASS place valid/invalid
+PASS row clear
+PASS column clear
+PASS score & combo
+PASS combo resets
+PASS energy gain and cap
+PASS ability needs full energy
+PASS game over detection
+PASS board is a real 8x8 matrix
+PASS every piece shape fits at every valid anchor and nowhere else
+PASS lineBonus values (1..4 lines, combo cap)
+PASS multi lines in one move beat the same lines one by one
+PASS result reports rows, cols, gain, mult and cleared cells
+PASS row + column in one move: crossing cell counted once, score = real
+PASS two rows at once
+PASS combo streak multiplies, resets on a non-clearing move, never inflates
+PASS invalid placement never changes score/combo/hand
+PASS same piece cannot be placed twice
+PASS save after clear restores identical score/combo/board
+PASS dropCell lift is configurable and keeps default
+PASS new hand after 3 placements
+PASS T1 first launch -> PLAY
+PASS T2 new session is fresh
+PASS T3 unfinished -> CONTINUE
+PASS T4 continue restores exactly
+PASS T5 cancel keeps session
+PASS T6 confirm replaces, stats kept
+PASS T7 completed -> PLAY
+Invalid saved session rejected
+Invalid saved session rejected
+Invalid saved session rejected
+Invalid saved session rejected
+Invalid saved session rejected
+PASS T8 corrupted -> PLAY, no crash
+PASS migration of old v1 save
+PASS costs are the documented values
+PASS blast @0 energy: refused, nothing changes
+PASS blast @99 energy: refused
+PASS blast @100 clears 3x3, counts real cubes, scores, spends exactly cost
+PASS blast on EMPTY area: no cost, no score (bug fixed)
+PASS blast at corner/edge stays in bounds; off-board refused free
+PASS blast refused during game over
+PASS blast runs game-over check afterwards
+PASS blast not reusable without recharge
+PASS old useAbility API returns structured result
+PASS shuffle @49 refused, @50 works and costs 50
+PASS shuffle keeps board, score, combo; new hand playable
+PASS shuffle replaces only remaining pieces (placed slots stay empty)
+PASS shuffle on a nearly full board still returns a fitting piece
+PASS shuffle with a totally full board refused for free
+PASS shuffle refused when game over
+PASS rescue refused when not stuck
+PASS rescue @74 refused, @75 works costs 75, game continues
+PASS rescue is limited per game (cannot postpone Game Over forever)
+PASS rescue with no free cell at all: refused, no energy spent
+PASS rescue is never automatic: placing the last piece into game over keeps energy
+PASS reset clears rescue counter
+PASS prism @99 refused; @100 removes only chosen cells and scores
+PASS prism rejects empty cell / dup / too many / out of range, all FREE
+PASS prism max selection allowed
+PASS prism refused while game over
+PASS two abilities cannot be active together
+PASS cancel restores normal play and costs nothing
+PASS pieces cannot be placed while an ability is being aimed
+PASS success clears active; failure keeps targeting alive
+PASS begin refused without energy / when over
+PASS energy never negative, never above 100
+PASS recharge after spend uses the unchanged +15/line formula
+PASS ability then line clear still scores with unchanged combo rules
+PASS blast does not touch combo
+PASS save/restore keeps energy + rescues, never a pending targeting state
+PASS old saves without rescues restore fine (migration)
+PASS session roundtrip validates with rescues
+PASS restored game that is stuck is still over (rescue dialog can reappear)
+PASS rescueHand: every piece fits, for 300 random boards
+PASS fitHand: at least one piece fits, for 300 random boards
+PASS locale files have identical key sets
+PASS every key used by code/markup exists in EN/AR/FR and is non-empty
+
+all 43 ability tests passed
+PASS no Perfect Clear on a fresh empty board / placing on empty board
+PASS Perfect Clear detected after placement+clear: bonus, energy, flag
+PASS no Perfect when any cube remains
+PASS bonus is flat: combo multiplier applies to line bonus only
+PASS combo continues after Perfect Clear
+PASS not awarded twice: next move on the now-empty board gives nothing
+PASS result of ONE move carries at most one Perfect bonus (two lines at once)
+PASS energy never exceeds 100 with Perfect
+PASS streak energy: combo>=4 gives +5, below gives none
+PASS combo multiplier cap unchanged
+PASS COMBO BREAK info: broke = previous streak, only on non-clearing move
+PASS Prism/Blast taint: no Perfect for the next 3 placements
+PASS taint expires after TAINT placements
+PASS ability that empties the board gives no Perfect bonus and no combo change
+PASS shuffle / rescue do not touch taint or award bonus
+PASS taint is saved and restored (clamped, old saves default 0)
+PASS reset clears taint
+PASS Perfect Clear while stuck-state logic still consistent (no hand -> refill, over check)
+PASS locale keys cx.* exist in EN/AR/FR
+
+all 19 combo/perfect tests passed

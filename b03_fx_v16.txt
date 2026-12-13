@@ -1,0 +1,42 @@
+PASS quality high: particle cap 140
+PASS quality high: body class
+PASS quality med: particle cap 70
+PASS quality med: body class
+PASS quality low: particle cap 24
+PASS quality low: body class
+PASS quality off: particle cap 0
+PASS quality off: body class
+PASS quality cycle wraps to auto
+PASS high: active particles 91 <= cap 140
+PASS high: grid state cleared the row (logic independent of effects)
+PASS high: all effects finished, loop stopped {'shards': 0, 'rings': 0, 'beams': 0, 'bolts': 0, 'cap': 140, 'pool': 160, 'running': False}
+PASS high: no leaked DOM effect nodes
+PASS high: no active tweens left
+PASS med: active particles 49 <= cap 70
+PASS med: grid state cleared the row (logic independent of effects)
+PASS med: all effects finished, loop stopped {'shards': 0, 'rings': 0, 'beams': 0, 'bolts': 0, 'cap': 70, 'pool': 160, 'running': False}
+PASS med: no leaked DOM effect nodes
+PASS med: no active tweens left
+PASS low: active particles 18 <= cap 24
+PASS low: grid state cleared the row (logic independent of effects)
+PASS low: all effects finished, loop stopped {'shards': 0, 'rings': 0, 'beams': 0, 'bolts': 0, 'cap': 24, 'pool': 160, 'running': False}
+PASS low: no leaked DOM effect nodes
+PASS low: no active tweens left
+PASS off: active particles 0 <= cap 0
+PASS off: no effect work at all
+PASS off: grid state cleared the row (logic independent of effects)
+PASS off: all effects finished, loop stopped {'shards': 0, 'rings': 0, 'beams': 0, 'bolts': 0, 'cap': 0, 'pool': 160, 'running': False}
+PASS off: no leaked DOM effect nodes
+PASS off: no active tweens left
+PASS score counter lands exactly on E.score
+PASS score identical with effects off (161)
+PASS flash feedback active for a 3-line move
+PASS low: camera shake + flash disabled
+PASS record effect triggered when passing best score
+PASS only one record banner
+PASS Reduce Motion: no particles
+PASS Reduce Motion: score immediate
+PASS settings button cycles + persists effects quality
+PASS no console/page errors []
+
+V16 FX: 40 passed, 0 failed of 40

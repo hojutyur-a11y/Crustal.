@@ -1,0 +1,209 @@
+PASS 412x915 single popup; old/recreated markup gone
+PASS 412x915 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 412x915 embedded asset bytes == assets/energy-abilities-premium.png
+PASS 412x915 asset == supplied upload
+PASS 412x915 screenshot of popup vs supplied PNG: mean pixel diff 5.81 (<8, browser resampling noise)
+PASS 412x915 no horizontal scroll (page & popup)
+PASS 412x915 popup inside viewport
+PASS 412x915 no visible dynamic patch at default values (energy 100, used 0)
+PASS 412x915 cards do not overlap
+PASS 412x915 touch targets >=44px (>=40 in landscape)
+PASS 412x915 live energy shown + costs from engine
+PASS 412x915 animation count sane (<=30)
+PASS 412x915 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 412x915 energy 0: all disabled
+PASS 412x915 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 412x915 disabled Second Chance cannot activate
+PASS 412x915 close button closes
+PASS 412x915 10x open/close: hidden, DOM stable, no errors
+PASS 412x915 blast: popup closes, aiming starts
+PASS 412x915 blast: -100 energy, 4 cubes (+8)
+PASS 412x915 shuffle: -50 energy
+PASS 412x915 prism: -100 energy, 2 cubes (+6)
+PASS 412x915 Second Chance #1 works (-75), counter 1
+PASS 412x915 Second Chance #2 works (-75), counter 2
+PASS 412x915 third Second Chance refused: Game Over (limit 2)
+PASS 412x915 ar dir ok, no horizontal scroll
+PASS 412x915 ar translated + live counter
+PASS 412x915 fr dir ok, no horizontal scroll
+PASS 412x915 fr translated + live counter
+PASS 412x915 en dir ok, no horizontal scroll
+PASS 412x915 en translated + live counter
+PASS 412x915 no console/page errors
+PASS 360x800 single popup; old/recreated markup gone
+PASS 360x800 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 360x800 no horizontal scroll (page & popup)
+PASS 360x800 popup inside viewport
+PASS 360x800 no visible dynamic patch at default values (energy 100, used 0)
+PASS 360x800 cards do not overlap
+PASS 360x800 touch targets >=44px (>=40 in landscape)
+PASS 360x800 live energy shown + costs from engine
+PASS 360x800 animation count sane (<=30)
+PASS 360x800 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 360x800 energy 0: all disabled
+PASS 360x800 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 360x800 disabled Second Chance cannot activate
+PASS 360x800 close button closes
+PASS 360x800 10x open/close: hidden, DOM stable, no errors
+PASS 360x800 blast: popup closes, aiming starts
+PASS 360x800 blast: -100 energy, 4 cubes (+8)
+PASS 360x800 shuffle: -50 energy
+PASS 360x800 prism: -100 energy, 2 cubes (+6)
+PASS 360x800 Second Chance #1 works (-75), counter 1
+PASS 360x800 Second Chance #2 works (-75), counter 2
+PASS 360x800 third Second Chance refused: Game Over (limit 2)
+PASS 360x800 ar dir ok, no horizontal scroll
+PASS 360x800 ar translated + live counter
+PASS 360x800 fr dir ok, no horizontal scroll
+PASS 360x800 fr translated + live counter
+PASS 360x800 en dir ok, no horizontal scroll
+PASS 360x800 en translated + live counter
+PASS 360x800 no console/page errors
+PASS 360x640 single popup; old/recreated markup gone
+PASS 360x640 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 360x640 no horizontal scroll (page & popup)
+PASS 360x640 popup inside viewport
+PASS 360x640 no visible dynamic patch at default values (energy 100, used 0)
+PASS 360x640 cards do not overlap
+PASS 360x640 touch targets >=44px (>=40 in landscape)
+PASS 360x640 live energy shown + costs from engine
+PASS 360x640 animation count sane (<=30)
+PASS 360x640 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 360x640 energy 0: all disabled
+PASS 360x640 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 360x640 disabled Second Chance cannot activate
+PASS 360x640 close button closes
+PASS 360x640 10x open/close: hidden, DOM stable, no errors
+PASS 360x640 blast: popup closes, aiming starts
+PASS 360x640 blast: -100 energy, 4 cubes (+8)
+PASS 360x640 shuffle: -50 energy
+PASS 360x640 prism: -100 energy, 2 cubes (+6)
+PASS 360x640 Second Chance #1 works (-75), counter 1
+PASS 360x640 Second Chance #2 works (-75), counter 2
+PASS 360x640 third Second Chance refused: Game Over (limit 2)
+PASS 360x640 ar dir ok, no horizontal scroll
+PASS 360x640 ar translated + live counter
+PASS 360x640 fr dir ok, no horizontal scroll
+PASS 360x640 fr translated + live counter
+PASS 360x640 en dir ok, no horizontal scroll
+PASS 360x640 en translated + live counter
+PASS 360x640 no console/page errors
+PASS 320x568 single popup; old/recreated markup gone
+PASS 320x568 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 320x568 no horizontal scroll (page & popup)
+PASS 320x568 popup inside viewport
+PASS 320x568 no visible dynamic patch at default values (energy 100, used 0)
+PASS 320x568 cards do not overlap
+PASS 320x568 touch targets >=44px (>=40 in landscape)
+PASS 320x568 live energy shown + costs from engine
+PASS 320x568 animation count sane (<=30)
+PASS 320x568 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 320x568 energy 0: all disabled
+PASS 320x568 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 320x568 disabled Second Chance cannot activate
+PASS 320x568 close button closes
+PASS 320x568 10x open/close: hidden, DOM stable, no errors
+PASS 320x568 blast: popup closes, aiming starts
+PASS 320x568 blast: -100 energy, 4 cubes (+8)
+PASS 320x568 shuffle: -50 energy
+PASS 320x568 prism: -100 energy, 2 cubes (+6)
+PASS 320x568 Second Chance #1 works (-75), counter 1
+PASS 320x568 Second Chance #2 works (-75), counter 2
+PASS 320x568 third Second Chance refused: Game Over (limit 2)
+PASS 320x568 ar dir ok, no horizontal scroll
+PASS 320x568 ar translated + live counter
+PASS 320x568 fr dir ok, no horizontal scroll
+PASS 320x568 fr translated + live counter
+PASS 320x568 en dir ok, no horizontal scroll
+PASS 320x568 en translated + live counter
+PASS 320x568 no console/page errors
+PASS 768x1024 single popup; old/recreated markup gone
+PASS 768x1024 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 768x1024 no horizontal scroll (page & popup)
+PASS 768x1024 popup inside viewport
+PASS 768x1024 no visible dynamic patch at default values (energy 100, used 0)
+PASS 768x1024 cards do not overlap
+PASS 768x1024 touch targets >=44px (>=40 in landscape)
+PASS 768x1024 live energy shown + costs from engine
+PASS 768x1024 animation count sane (<=30)
+PASS 768x1024 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 768x1024 energy 0: all disabled
+PASS 768x1024 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 768x1024 disabled Second Chance cannot activate
+PASS 768x1024 close button closes
+PASS 768x1024 10x open/close: hidden, DOM stable, no errors
+PASS 768x1024 blast: popup closes, aiming starts
+PASS 768x1024 blast: -100 energy, 4 cubes (+8)
+PASS 768x1024 shuffle: -50 energy
+PASS 768x1024 prism: -100 energy, 2 cubes (+6)
+PASS 768x1024 Second Chance #1 works (-75), counter 1
+PASS 768x1024 Second Chance #2 works (-75), counter 2
+PASS 768x1024 third Second Chance refused: Game Over (limit 2)
+PASS 768x1024 ar dir ok, no horizontal scroll
+PASS 768x1024 ar translated + live counter
+PASS 768x1024 fr dir ok, no horizontal scroll
+PASS 768x1024 fr translated + live counter
+PASS 768x1024 en dir ok, no horizontal scroll
+PASS 768x1024 en translated + live counter
+PASS 768x1024 no console/page errors
+PASS 1280x800 single popup; old/recreated markup gone
+PASS 1280x800 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 1280x800 no horizontal scroll (page & popup)
+PASS 1280x800 popup inside viewport
+PASS 1280x800 no visible dynamic patch at default values (energy 100, used 0)
+PASS 1280x800 cards do not overlap
+PASS 1280x800 touch targets >=44px (>=40 in landscape)
+PASS 1280x800 live energy shown + costs from engine
+PASS 1280x800 animation count sane (<=30)
+PASS 1280x800 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 1280x800 energy 0: all disabled
+PASS 1280x800 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 1280x800 disabled Second Chance cannot activate
+PASS 1280x800 close button closes
+PASS 1280x800 10x open/close: hidden, DOM stable, no errors
+PASS 1280x800 blast: popup closes, aiming starts
+PASS 1280x800 blast: -100 energy, 4 cubes (+8)
+PASS 1280x800 shuffle: -50 energy
+PASS 1280x800 prism: -100 energy, 2 cubes (+6)
+PASS 1280x800 Second Chance #1 works (-75), counter 1
+PASS 1280x800 Second Chance #2 works (-75), counter 2
+PASS 1280x800 third Second Chance refused: Game Over (limit 2)
+PASS 1280x800 ar dir ok, no horizontal scroll
+PASS 1280x800 ar translated + live counter
+PASS 1280x800 fr dir ok, no horizontal scroll
+PASS 1280x800 fr translated + live counter
+PASS 1280x800 en dir ok, no horizontal scroll
+PASS 1280x800 en translated + live counter
+PASS 1280x800 no console/page errors
+PASS 844x390 single popup; old/recreated markup gone
+PASS 844x390 popup is ONE <img> of the supplied PNG (1086x1448, object-fit contain, no CSS art)
+PASS 844x390 no horizontal scroll (page & popup)
+PASS 844x390 popup inside viewport
+PASS 844x390 no visible dynamic patch at default values (energy 100, used 0)
+PASS 844x390 cards do not overlap
+PASS 844x390 touch targets >=44px (>=40 in landscape)
+PASS 844x390 live energy shown + costs from engine
+PASS 844x390 animation count sane (<=30)
+PASS 844x390 live update: energy 60 -> patch shows 60/100, blast/prism dimmed, shuffle active
+PASS 844x390 energy 0: all disabled
+PASS 844x390 Second Chance live counter patch Used 1/2, still disabled (not stuck)
+PASS 844x390 disabled Second Chance cannot activate
+PASS 844x390 close button closes
+PASS 844x390 10x open/close: hidden, DOM stable, no errors
+PASS 844x390 blast: popup closes, aiming starts
+PASS 844x390 blast: -100 energy, 4 cubes (+8)
+PASS 844x390 shuffle: -50 energy
+PASS 844x390 prism: -100 energy, 2 cubes (+6)
+PASS 844x390 Second Chance #1 works (-75), counter 1
+PASS 844x390 Second Chance #2 works (-75), counter 2
+PASS 844x390 third Second Chance refused: Game Over (limit 2)
+PASS 844x390 ar dir ok, no horizontal scroll
+PASS 844x390 ar translated + live counter
+PASS 844x390 fr dir ok, no horizontal scroll
+PASS 844x390 fr translated + live counter
+PASS 844x390 en dir ok, no horizontal scroll
+PASS 844x390 en translated + live counter
+PASS 844x390 no console/page errors
+PASS reduce-motion: opens, closes instantly, no animations
+
+207/207 checks passed

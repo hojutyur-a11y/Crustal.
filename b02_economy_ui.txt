@@ -1,0 +1,35 @@
+PASS label FREE before first undo
+PASS first undo FREE at 0 energy: executed, energy stays 0
+PASS label now shows 75 ⚡ and 2/3 left
+PASS second undo refused at 0 energy: board unchanged, nothing charged
+PASS insufficient-energy message shows cost and balance
+PASS pill marked low
+PASS second undo costs 75: executed, energy 100 -> 25
+PASS energy bar updates immediately
+PASS exactly 75 energy: paid undo works, energy 0 (never negative)
+PASS hint label FREE
+PASS first hint FREE at 0 energy: shown, energy 0, counter 1
+PASS hint label now 40 ⚡, 4/5
+PASS second hint refused at 0 energy, no use consumed
+PASS second hint costs 40: energy 100 -> 60, hints 2
+PASS hint does not move: board/hand untouched
+PASS hint limit 5 reached: refused, no deduction
+PASS 3 rapid taps = ONE undo, ONE deduction (100 -> 25), 1 piece still on board
+PASS 3 rapid hint taps = ONE paid hint (100 -> 60)
+PASS refresh: free uses NOT restored (counters persisted)
+PASS pause+resume keeps counters
+PASS new game: FREE again, counters reset
+PASS no hint/charge while paused
+PASS old save w/o counters: FREE available
+PASS ar: FREE label translated (hint pill)
+PASS ar: insufficient-energy toast translated with cost and balance
+PASS fr: FREE label translated (hint pill)
+PASS fr: insufficient-energy toast translated with cost and balance
+PASS 320x568: pills inside viewport, hit areas overlap nothing
+PASS 360x640: pills inside viewport, hit areas overlap nothing
+PASS 360x740: pills inside viewport, hit areas overlap nothing
+PASS 390x844: pills inside viewport, hit areas overlap nothing
+PASS 412x915: pills inside viewport, hit areas overlap nothing
+PASS no console/page errors
+
+UI economy: 33 passed, 0 failed, 0 skipped of 33

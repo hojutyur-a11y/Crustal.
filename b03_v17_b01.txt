@@ -1,0 +1,19 @@
+PASS effects running before pause
+PASS paused: ZERO rAF calls while effects are frozen (V16: ~60/s)
+PASS paused: Fx loop stopped
+PASS paused: effect state kept (not lost)
+PASS resume: effects continue
+PASS after resume: effects finish and loop stops
+PASS 15x pause/resume: idle game has 0 rAF calls
+PASS line clear identical when paused during effects
+PASS visible: audio running, music timer active
+PASS hidden: AudioContext suspended
+PASS hidden: music timer cleared (no background timers)
+PASS hidden: sounds not scheduled
+PASS return: audio resumed, exactly ONE music timer
+PASS 10x background/return: still exactly one music timer
+PASS music off: no timer
+PASS Fx.size same size is a no-op
+PASS no console/page errors []
+
+V17 B01: 17 passed, 0 failed of 17

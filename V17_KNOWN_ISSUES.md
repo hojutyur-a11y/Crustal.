@@ -1,0 +1,16 @@
+# V17 — Known issues / limits (after BATCH 00 + 01)
+- Only BATCH 00-03 are done.  (03), WebGL 3D (04), VFX (05), combo/audio (06), adaptive quality (07), mobile/memory (08), integration (09), release (10) are NOT implemented. The cubes are still CSS (V16).
+- No real Android phone was available. All numbers come from headless Chromium (software rendering, shared CPU) and are not phone numbers.
+- Heap size could not be measured reliably (headless `performance.memory` is quantized to 10 MB). Leak checks use DOM nodes, timers, listeners and effect pools instead.
+- Drag-input latency p95 is noisy (7–33 ms on both V16 and V17 between identical runs). No improvement or regression is claimed.
+- drag_precision full run completed after B02 (7,987 checks, 0 failures). Chunks must be run one viewport at a time (`--only <name>`) because the whole suite exceeds the tool time limit.
+- `tests/eab_ui.py` skips 1 check (needs the supplied PNG, not present here).
+- Single-core container: running browser suites in parallel causes flaky timing (also noted in V16 report).
+- The V16 design choices still stand: 8x8 board, CSS "3D", Anim.js covers score counter/tweens only.
+- B02: `eab_ui.py` not re-run after B02. Predicted pointer events deliberately not used (preview must equal drop). Shake is cancelled when a drag starts (cosmetic loss only).
+- B03: 9 setTimeout remain on purpose (see changelog). timeline/seq/timeScale have no gameplay consumer yet. Not measured: effect of the single loop on real phones.
+- B03: the test harness reports 60 fps where B01/B02 reported 77: measurement artifact explained in V17_TEST_REPORT.md.
+- B04 scope: 3D is applied to the BOARD cubes only. Tray pieces and the dragged ghost are still V16 sprite cubes (the ghost has CSS drop-shadow glow for valid/invalid that a transparent-DOM approach would lose). The visual mismatch between a ghost and the board cube it lands on is real and is scheduled for integration (B09). Destruction/shatter and placement shockwave are still V16 CSS/canvas effects (B05).
+- B04: WebGL2 only (no WebGL1 path); without WebGL2 the V16 cubes are used. No cast shadows, no screen-space AO (AO is baked into the walls), no bloom (by brief).
+- B04: all GPU rendering was verified on SwiftShader (software) in headless Chromium: correctness, hue per colour, fallback, context loss/restore and resource counts are proven; GPU frame cost on real phones is NOT measured. Auto quality in headless picks LOW, so legacy suites ran on CSS cubes; the 3D path is covered by `tests/v17_b04.py` (23 checks) and the screenshot, not by the older UI suites.
+- B04: preview "about to clear" highlight is mirrored on 3D cubes by reading the existing `.clr` class (brightness boost); it is not visually compared against V16 pixel by pixel.

@@ -1,0 +1,190 @@
+PASS 412x915 pause opens
+PASS 412x915 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 412x915 panel fully inside viewport
+PASS 412x915 aspect ratio kept (1122:1402)
+PASS 412x915 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 412x915 scene outside panel unchanged by pause (diff 0.00)
+PASS 412x915 hit zones cover visible buttons (no big overshoot)
+PASS 412x915 all hit zones >=44px
+PASS 412x915 hit zones do not overlap
+PASS 412x915 game input blocked while paused
+PASS 412x915 resume: hidden, same state
+PASS 412x915 hidden panel does not capture touches
+PASS 412x915 reopen: DOM stable (no re-creation)
+PASS 412x915 sound toggles + OFF badge
+PASS 412x915 sound toggles back, badge hidden
+PASS 412x915 music toggles + OFF badge
+PASS 412x915 music back
+PASS 412x915 settings opens
+PASS 412x915 restart asks confirmation first
+PASS 412x915 restart cancelled: score kept
+PASS 412x915 restart confirmed: new round, panel closed
+PASS 412x915 main menu: home shown, session offered
+PASS 412x915 continue restores score 55
+PASS 412x915 keyboard Enter on RESUME
+PASS 412x915 ar aria-label localized
+PASS 412x915 fr aria-label localized
+PASS 412x915 no console/page errors
+PASS 360x640 pause opens
+PASS 360x640 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 360x640 panel fully inside viewport
+PASS 360x640 aspect ratio kept (1122:1402)
+PASS 360x640 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 360x640 scene outside panel unchanged by pause (diff 0.00)
+PASS 360x640 hit zones cover visible buttons (no big overshoot)
+PASS 360x640 all hit zones >=44px
+PASS 360x640 hit zones do not overlap
+PASS 360x640 game input blocked while paused
+PASS 360x640 resume: hidden, same state
+PASS 360x640 hidden panel does not capture touches
+PASS 360x640 reopen: DOM stable (no re-creation)
+PASS 360x640 sound toggles + OFF badge
+PASS 360x640 sound toggles back, badge hidden
+PASS 360x640 music toggles + OFF badge
+PASS 360x640 music back
+PASS 360x640 settings opens
+PASS 360x640 restart asks confirmation first
+PASS 360x640 restart cancelled: score kept
+PASS 360x640 restart confirmed: new round, panel closed
+PASS 360x640 main menu: home shown, session offered
+PASS 360x640 continue restores score 55
+PASS 360x640 keyboard Enter on RESUME
+PASS 360x640 ar aria-label localized
+PASS 360x640 fr aria-label localized
+PASS 360x640 no console/page errors
+PASS 320x568 pause opens
+PASS 320x568 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 320x568 panel fully inside viewport
+PASS 320x568 aspect ratio kept (1122:1402)
+PASS 320x568 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 320x568 scene outside panel unchanged by pause (diff 0.00)
+PASS 320x568 hit zones cover visible buttons (no big overshoot)
+PASS 320x568 all hit zones >=44px
+PASS 320x568 hit zones do not overlap
+PASS 320x568 game input blocked while paused
+PASS 320x568 resume: hidden, same state
+PASS 320x568 hidden panel does not capture touches
+PASS 320x568 reopen: DOM stable (no re-creation)
+PASS 320x568 sound toggles + OFF badge
+PASS 320x568 sound toggles back, badge hidden
+PASS 320x568 music toggles + OFF badge
+PASS 320x568 music back
+PASS 320x568 settings opens
+PASS 320x568 restart asks confirmation first
+PASS 320x568 restart cancelled: score kept
+PASS 320x568 restart confirmed: new round, panel closed
+PASS 320x568 main menu: home shown, session offered
+PASS 320x568 continue restores score 55
+PASS 320x568 keyboard Enter on RESUME
+PASS 320x568 ar aria-label localized
+PASS 320x568 fr aria-label localized
+PASS 320x568 no console/page errors
+PASS 390x844 pause opens
+PASS 390x844 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 390x844 panel fully inside viewport
+PASS 390x844 aspect ratio kept (1122:1402)
+PASS 390x844 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 390x844 scene outside panel unchanged by pause (diff 0.00)
+PASS 390x844 hit zones cover visible buttons (no big overshoot)
+PASS 390x844 all hit zones >=44px
+PASS 390x844 hit zones do not overlap
+PASS 390x844 game input blocked while paused
+PASS 390x844 resume: hidden, same state
+PASS 390x844 hidden panel does not capture touches
+PASS 390x844 reopen: DOM stable (no re-creation)
+PASS 390x844 sound toggles + OFF badge
+PASS 390x844 sound toggles back, badge hidden
+PASS 390x844 music toggles + OFF badge
+PASS 390x844 music back
+PASS 390x844 settings opens
+PASS 390x844 restart asks confirmation first
+PASS 390x844 restart cancelled: score kept
+PASS 390x844 restart confirmed: new round, panel closed
+PASS 390x844 main menu: home shown, session offered
+PASS 390x844 continue restores score 55
+PASS 390x844 keyboard Enter on RESUME
+PASS 390x844 ar aria-label localized
+PASS 390x844 fr aria-label localized
+PASS 390x844 no console/page errors
+PASS 844x390 pause opens
+PASS 844x390 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 844x390 panel fully inside viewport
+PASS 844x390 aspect ratio kept (1122:1402)
+PASS 844x390 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 844x390 scene outside panel unchanged by pause (diff 0.00)
+PASS 844x390 hit zones cover visible buttons (no big overshoot)
+PASS 844x390 hit zones do not overlap
+PASS 844x390 game input blocked while paused
+PASS 844x390 resume: hidden, same state
+PASS 844x390 hidden panel does not capture touches
+PASS 844x390 reopen: DOM stable (no re-creation)
+PASS 844x390 sound toggles + OFF badge
+PASS 844x390 sound toggles back, badge hidden
+PASS 844x390 music toggles + OFF badge
+PASS 844x390 music back
+PASS 844x390 settings opens
+PASS 844x390 restart asks confirmation first
+PASS 844x390 restart cancelled: score kept
+PASS 844x390 restart confirmed: new round, panel closed
+PASS 844x390 main menu: home shown, session offered
+PASS 844x390 continue restores score 55
+PASS 844x390 keyboard Enter on RESUME
+PASS 844x390 ar aria-label localized
+PASS 844x390 fr aria-label localized
+PASS 844x390 no console/page errors
+PASS 768x1024 pause opens
+PASS 768x1024 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 768x1024 panel fully inside viewport
+PASS 768x1024 aspect ratio kept (1122:1402)
+PASS 768x1024 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 768x1024 scene outside panel unchanged by pause (diff 0.00)
+PASS 768x1024 hit zones cover visible buttons (no big overshoot)
+PASS 768x1024 all hit zones >=44px
+PASS 768x1024 hit zones do not overlap
+PASS 768x1024 game input blocked while paused
+PASS 768x1024 resume: hidden, same state
+PASS 768x1024 hidden panel does not capture touches
+PASS 768x1024 reopen: DOM stable (no re-creation)
+PASS 768x1024 sound toggles + OFF badge
+PASS 768x1024 sound toggles back, badge hidden
+PASS 768x1024 music toggles + OFF badge
+PASS 768x1024 music back
+PASS 768x1024 settings opens
+PASS 768x1024 restart asks confirmation first
+PASS 768x1024 restart cancelled: score kept
+PASS 768x1024 restart confirmed: new round, panel closed
+PASS 768x1024 main menu: home shown, session offered
+PASS 768x1024 continue restores score 55
+PASS 768x1024 keyboard Enter on RESUME
+PASS 768x1024 ar aria-label localized
+PASS 768x1024 fr aria-label localized
+PASS 768x1024 no console/page errors
+PASS 1280x800 pause opens
+PASS 1280x800 no old pause elements (.pzst/.zl/.zxs/old ids)
+PASS 1280x800 panel fully inside viewport
+PASS 1280x800 aspect ratio kept (1122:1402)
+PASS 1280x800 overlay transparent, scene background untouched, image 100% contain-fit
+PASS 1280x800 scene outside panel unchanged by pause (diff 0.00)
+PASS 1280x800 hit zones cover visible buttons (no big overshoot)
+PASS 1280x800 hit zones do not overlap
+PASS 1280x800 game input blocked while paused
+PASS 1280x800 resume: hidden, same state
+PASS 1280x800 hidden panel does not capture touches
+PASS 1280x800 reopen: DOM stable (no re-creation)
+PASS 1280x800 sound toggles + OFF badge
+PASS 1280x800 sound toggles back, badge hidden
+PASS 1280x800 music toggles + OFF badge
+PASS 1280x800 music back
+PASS 1280x800 settings opens
+PASS 1280x800 restart asks confirmation first
+PASS 1280x800 restart cancelled: score kept
+PASS 1280x800 restart confirmed: new round, panel closed
+PASS 1280x800 main menu: home shown, session offered
+PASS 1280x800 continue restores score 55
+PASS 1280x800 keyboard Enter on RESUME
+PASS 1280x800 ar aria-label localized
+PASS 1280x800 fr aria-label localized
+PASS 1280x800 no console/page errors
+PASS reduce-motion: open/resume ok
+
+188/188 checks passed

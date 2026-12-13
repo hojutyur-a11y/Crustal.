@@ -1,0 +1,17 @@
+PASS precondition: shake offsets the board by 3.00px at pointerdown
+PASS drag started during a shake commits the cell the finger is really over (expected [[5, 5]], got [[5, 5]])
+PASS shake cancelled at drag start (board at rest)
+PASS second drag right after a shake commits exactly one piece
+PASS no page errors []
+PASS monitor disabled by default
+PASS disabled monitor counts nothing
+PASS ?perf=1 enables the monitor
+  stats {'drags': 1, 'pointermoves': 34, 'framesComputed': 21, 'duplicateFramesSkipped': 15, 'previewUpdates': 7, 'transformWrites': 11, 'transformWritesSkipped': 10, 'latencyMs': {'p50': 6.6, 'p95': 9.4, 'max': 10.1}, 'calcMs': {'avg': 0.0048, 'p95': 0}, 'previewMs': {'avg': 0.0714, 'p95': 0.2}, 'frameGapMs': {'p50': 16.8, 'p95': 33.6}}
+PASS monitor counts pointer events
+PASS repeated identical finger positions are skipped, not recomputed (15 skipped)
+PASS ghost transform written at most once per computed frame
+PASS placement compute p95 0 ms (< 2 ms)
+PASS preview update p95 0.2 ms (< 4 ms)
+PASS no page errors
+
+V17 B02: 14 passed, 0 failed of 14

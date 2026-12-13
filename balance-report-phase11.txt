@@ -1,0 +1,4 @@
+greedy bot, 400 games, 7196 moves: Perfect Clears 2; avg points/move 6.8; avg energy/move 2.97
+line-clear moves by combo level x1..x5+: 1208 / 284 / 42 / 10 / 3
+Perfect bonus 150 pts flat (= 1 line at x5 is 50, 2 lines x1 is 40, 4 lines x1 is 160, 4 lines x5 is 800): a Perfect equals ~ a 4-line clear at x1, never multiplied by combo.
+Perfect energy +25 (a 1-line clear gives 15, combo adds 10; streak x4+ adds 5): a Perfect is worth ~2 line clears of energy; full bar still needs ~4 Perfect-class moves. Abilities taint Perfect for 3 placements.

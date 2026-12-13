@@ -1,0 +1,81 @@
+PASS 412x915 fresh game: no banner, score 0
+PASS 412x915 perfect: board empty, score 1+10+150, energy 15+25+30
+PASS 412x915 perfect: banner PERFECT CLEAR + bonus text
+PASS 412x915 perfect banner inside board width
+PASS 412x915 no second bonus on next move
+PASS 412x915 banner cleaned up
+PASS 412x915 combo x2 banner (c2) named DOUBLE COMBO + multiplier x2
+PASS 412x915 combo x3 banner (c3) named TRIPLE COMBO + multiplier x3
+PASS 412x915 combo x4 banner (c4) named MEGA COMBO + multiplier x4
+PASS 412x915 combo x5 banner (c5) named ULTRA COMBO + multiplier x5
+PASS 412x915 x5 shows ULTRA COMBO
+PASS 412x915 combo break banner after x4
+PASS 412x915 short chain (x1) break is silent
+PASS 412x915 pause: banner animation paused
+PASS 412x915 particle cap holds under 40x effects
+PASS 412x915 frame time while perfect FX runs (headless sw render)
+   frame ms 412x915 {'avg': 16.2, 'max': 16.8}
+PASS 412x915 restore after perfect: score 161, energy 70, board empty
+PASS 412x915 ability then row clear: no Perfect bonus (tainted)
+PASS 412x915 ar perfect banner text
+PASS 412x915 ar banner fits board
+PASS 412x915 fr perfect banner text
+PASS 412x915 fr banner fits board
+PASS 412x915 en perfect banner text
+PASS 412x915 en banner fits board
+PASS 412x915 no console/page errors
+PASS 360x640 fresh game: no banner, score 0
+PASS 360x640 perfect: board empty, score 1+10+150, energy 15+25+30
+PASS 360x640 perfect: banner PERFECT CLEAR + bonus text
+PASS 360x640 perfect banner inside board width
+PASS 360x640 no second bonus on next move
+PASS 360x640 banner cleaned up
+PASS 360x640 combo x2 banner (c2) named DOUBLE COMBO + multiplier x2
+PASS 360x640 combo x3 banner (c3) named TRIPLE COMBO + multiplier x3
+PASS 360x640 combo x4 banner (c4) named MEGA COMBO + multiplier x4
+PASS 360x640 combo x5 banner (c5) named ULTRA COMBO + multiplier x5
+PASS 360x640 x5 shows ULTRA COMBO
+PASS 360x640 combo break banner after x4
+PASS 360x640 short chain (x1) break is silent
+PASS 360x640 pause: banner animation paused
+PASS 360x640 particle cap holds under 40x effects
+PASS 360x640 frame time while perfect FX runs (headless sw render)
+   frame ms 360x640 {'avg': 16.1, 'max': 16.8}
+PASS 360x640 restore after perfect: score 161, energy 70, board empty
+PASS 360x640 ability then row clear: no Perfect bonus (tainted)
+PASS 360x640 ar perfect banner text
+PASS 360x640 ar banner fits board
+PASS 360x640 fr perfect banner text
+PASS 360x640 fr banner fits board
+PASS 360x640 en perfect banner text
+PASS 360x640 en banner fits board
+PASS 360x640 no console/page errors
+PASS 320x568 fresh game: no banner, score 0
+PASS 320x568 perfect: board empty, score 1+10+150, energy 15+25+30
+PASS 320x568 perfect: banner PERFECT CLEAR + bonus text
+PASS 320x568 perfect banner inside board width
+PASS 320x568 no second bonus on next move
+PASS 320x568 banner cleaned up
+PASS 320x568 combo x2 banner (c2) named DOUBLE COMBO + multiplier x2
+PASS 320x568 combo x3 banner (c3) named TRIPLE COMBO + multiplier x3
+PASS 320x568 combo x4 banner (c4) named MEGA COMBO + multiplier x4
+PASS 320x568 combo x5 banner (c5) named ULTRA COMBO + multiplier x5
+PASS 320x568 x5 shows ULTRA COMBO
+PASS 320x568 combo break banner after x4
+PASS 320x568 short chain (x1) break is silent
+PASS 320x568 pause: banner animation paused
+PASS 320x568 particle cap holds under 40x effects
+PASS 320x568 frame time while perfect FX runs (headless sw render)
+   frame ms 320x568 {'avg': 16.2, 'max': 16.8}
+PASS 320x568 restore after perfect: score 161, energy 70, board empty
+PASS 320x568 ability then row clear: no Perfect bonus (tainted)
+PASS 320x568 ar perfect banner text
+PASS 320x568 ar banner fits board
+PASS 320x568 fr perfect banner text
+PASS 320x568 fr banner fits board
+PASS 320x568 en perfect banner text
+PASS 320x568 en banner fits board
+PASS 320x568 no console/page errors
+PASS reduce-motion: perfect still scores, no errors
+
+76/76 browser checks passed

@@ -1,0 +1,126 @@
+{
+ "label": "v17",
+ "viewport": "412x915 @2x touch, headless Chromium (software GL, shared CPU) - NOT a phone",
+ "scenarios": {
+  "load": {
+   "domContentLoaded_ms": 396,
+   "load_ms": 397,
+   "html_bytes": 10132910
+  },
+  "A_idle_2s": {
+   "rAF_calls": 0,
+   "timers_outstanding": 0,
+   "intervals_active": 1,
+   "dom_nodes": 287
+  },
+  "B_clear_high": {
+   "frames": {
+    "n": 103,
+    "avg_fps": 79.2,
+    "p50": 16.6,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over33ms": 0,
+    "low1pct_fps": 59.5
+   },
+   "max_particles_pool": 160,
+   "after": {
+    "shards": 0,
+    "rings": 0,
+    "beams": 0,
+    "bolts": 0,
+    "cap": 140,
+    "pool": 160,
+    "running": false
+   }
+  },
+  "C_paused_2s_effects_were_active": {
+   "rAF_calls": 0,
+   "fx": {
+    "shards": 91,
+    "rings": 4,
+    "beams": 1,
+    "bolts": 0,
+    "cap": 140,
+    "pool": 160,
+    "running": false
+   }
+  },
+  "C_after_resume": {
+   "fx": {
+    "shards": 0,
+    "rings": 0,
+    "beams": 0,
+    "bolts": 0,
+    "cap": 140,
+    "pool": 160,
+    "running": false
+   },
+   "rAF_calls_next_1s": 0
+  },
+  "D_background_music": {
+   "visible_before": {
+    "iv": 1,
+    "ac": "running"
+   },
+   "while_hidden": {
+    "iv": 0,
+    "ac": "suspended"
+   },
+   "after_return": {
+    "iv": 1,
+    "ac": "running"
+   }
+  },
+  "E_restart_x20": {
+   "start": {
+    "dom": 274,
+    "tm": 0,
+    "iv": 0,
+    "ls": 22,
+    "ghosts": 0,
+    "heap": 10000000
+   },
+   "end": {
+    "dom": 281,
+    "tm": 0,
+    "iv": 0,
+    "ls": 22,
+    "ghosts": 0,
+    "heap": 10000000
+   },
+   "delta": {
+    "dom": 7,
+    "tm": 0,
+    "iv": 0,
+    "ls": 0,
+    "ghosts": 0,
+    "heap": 0
+   }
+  },
+  "F_quality_switch_x30": {
+   "fx": {
+    "shards": 0,
+    "rings": 0,
+    "beams": 0,
+    "bolts": 0,
+    "cap": 24,
+    "pool": 160,
+    "running": false
+   },
+   "tm": 0,
+   "anim": {
+    "active": 0,
+    "loop": false
+   }
+  },
+  "G_drag_input_latency_ms": {
+   "n": 54,
+   "median": 5.4,
+   "p95": 7.4,
+   "max": 13.6
+  }
+ },
+ "console_errors": []
+}

@@ -1,0 +1,123 @@
+PASS 412x915 sheet opens with 4 abilities
+PASS 412x915 @0 energy all disabled
+PASS 412x915 disabled cards state a reason
+PASS 412x915 disabled ability does not start
+PASS 412x915 @100 blast/shuffle/prism enabled, rescue needs stuck
+PASS 412x915 sheet cards >=44px tall
+PASS 412x915 blast: aim bar shown, tray dimmed
+PASS 412x915 blast: confirm disabled before aiming
+PASS 412x915 #abx touch target >=40px
+PASS 412x915 #aby touch target >=40px
+PASS 412x915 blast: empty area refused (no target, energy kept)
+PASS 412x915 blast: 3x3 preview = 9 cells
+PASS 412x915 blast: confirm enabled
+PASS 412x915 cancel: nothing spent, mode off
+PASS 412x915 drag&drop works after cancelled ability
+PASS 412x915 blast confirm: energy 0, score +10, 5 cubes gone, double-tap spends once
+PASS 412x915 prism: empty cell not selectable
+PASS 412x915 prism: tap again deselects
+PASS 412x915 prism: counter shows 3/6
+PASS 412x915 prism confirm: only chosen cells removed, +9, energy 0
+PASS 412x915 prism: max 6 enforced
+PASS 412x915 shuffle: -50 energy, 3 new playable pieces, no game over
+PASS 412x915 stuck @100: Second Chance dialog appears (not auto-used)
+PASS 412x915 accept: -75 energy, playable hand, game continues
+PASS 412x915 decline: Game Over shown, energy kept
+PASS 412x915 stuck @50: no dialog, direct Game Over
+PASS 412x915 paused while aiming
+PASS 412x915 resume: aiming intact, energy untouched
+PASS 412x915 after reload: CONTINUE offered
+PASS 412x915 restore: energy 80, rescues 1, no pending aim
+PASS 412x915 ar sheet: no card overflow, dir ok
+PASS 412x915 ar names translated
+PASS 412x915 ar aim bar: no overflow
+PASS 412x915 fr sheet: no card overflow, dir ok
+PASS 412x915 fr names translated
+PASS 412x915 fr aim bar: no overflow
+PASS 412x915 en sheet: no card overflow, dir ok
+PASS 412x915 en names translated
+PASS 412x915 en aim bar: no overflow
+PASS 412x915 no console/page errors
+PASS 360x640 sheet opens with 4 abilities
+PASS 360x640 @0 energy all disabled
+PASS 360x640 disabled cards state a reason
+PASS 360x640 disabled ability does not start
+PASS 360x640 @100 blast/shuffle/prism enabled, rescue needs stuck
+PASS 360x640 sheet cards >=44px tall
+PASS 360x640 blast: aim bar shown, tray dimmed
+PASS 360x640 blast: confirm disabled before aiming
+PASS 360x640 #abx touch target >=40px
+PASS 360x640 #aby touch target >=40px
+PASS 360x640 blast: empty area refused (no target, energy kept)
+PASS 360x640 blast: 3x3 preview = 9 cells
+PASS 360x640 blast: confirm enabled
+PASS 360x640 cancel: nothing spent, mode off
+PASS 360x640 drag&drop works after cancelled ability
+PASS 360x640 blast confirm: energy 0, score +10, 5 cubes gone, double-tap spends once
+PASS 360x640 prism: empty cell not selectable
+PASS 360x640 prism: tap again deselects
+PASS 360x640 prism: counter shows 3/6
+PASS 360x640 prism confirm: only chosen cells removed, +9, energy 0
+PASS 360x640 prism: max 6 enforced
+PASS 360x640 shuffle: -50 energy, 3 new playable pieces, no game over
+PASS 360x640 stuck @100: Second Chance dialog appears (not auto-used)
+PASS 360x640 accept: -75 energy, playable hand, game continues
+PASS 360x640 decline: Game Over shown, energy kept
+PASS 360x640 stuck @50: no dialog, direct Game Over
+PASS 360x640 paused while aiming
+PASS 360x640 resume: aiming intact, energy untouched
+PASS 360x640 after reload: CONTINUE offered
+PASS 360x640 restore: energy 80, rescues 1, no pending aim
+PASS 360x640 ar sheet: no card overflow, dir ok
+PASS 360x640 ar names translated
+PASS 360x640 ar aim bar: no overflow
+PASS 360x640 fr sheet: no card overflow, dir ok
+PASS 360x640 fr names translated
+PASS 360x640 fr aim bar: no overflow
+PASS 360x640 en sheet: no card overflow, dir ok
+PASS 360x640 en names translated
+PASS 360x640 en aim bar: no overflow
+PASS 360x640 no console/page errors
+PASS 320x568 sheet opens with 4 abilities
+PASS 320x568 @0 energy all disabled
+PASS 320x568 disabled cards state a reason
+PASS 320x568 disabled ability does not start
+PASS 320x568 @100 blast/shuffle/prism enabled, rescue needs stuck
+PASS 320x568 sheet cards >=44px tall
+PASS 320x568 blast: aim bar shown, tray dimmed
+PASS 320x568 blast: confirm disabled before aiming
+PASS 320x568 #abx touch target >=40px
+PASS 320x568 #aby touch target >=40px
+PASS 320x568 blast: empty area refused (no target, energy kept)
+PASS 320x568 blast: 3x3 preview = 9 cells
+PASS 320x568 blast: confirm enabled
+PASS 320x568 cancel: nothing spent, mode off
+PASS 320x568 drag&drop works after cancelled ability
+PASS 320x568 blast confirm: energy 0, score +10, 5 cubes gone, double-tap spends once
+PASS 320x568 prism: empty cell not selectable
+PASS 320x568 prism: tap again deselects
+PASS 320x568 prism: counter shows 3/6
+PASS 320x568 prism confirm: only chosen cells removed, +9, energy 0
+PASS 320x568 prism: max 6 enforced
+PASS 320x568 shuffle: -50 energy, 3 new playable pieces, no game over
+PASS 320x568 stuck @100: Second Chance dialog appears (not auto-used)
+PASS 320x568 accept: -75 energy, playable hand, game continues
+PASS 320x568 decline: Game Over shown, energy kept
+PASS 320x568 stuck @50: no dialog, direct Game Over
+PASS 320x568 paused while aiming
+PASS 320x568 resume: aiming intact, energy untouched
+PASS 320x568 after reload: CONTINUE offered
+PASS 320x568 restore: energy 80, rescues 1, no pending aim
+PASS 320x568 ar sheet: no card overflow, dir ok
+PASS 320x568 ar names translated
+PASS 320x568 ar aim bar: no overflow
+PASS 320x568 fr sheet: no card overflow, dir ok
+PASS 320x568 fr names translated
+PASS 320x568 fr aim bar: no overflow
+PASS 320x568 en sheet: no card overflow, dir ok
+PASS 320x568 en names translated
+PASS 320x568 en aim bar: no overflow
+PASS 320x568 no console/page errors
+PASS reduce-motion: blast still works, no FX errors
+
+121/121 browser checks passed
